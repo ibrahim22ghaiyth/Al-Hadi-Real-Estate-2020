@@ -1,0 +1,334 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background: #f7f3ec;
+}
+
+a {
+  text-decoration: none;
+}
+
+.client-header {
+  background: rgba(20, 42, 52, 0.96);
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.brand {
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: .3px;
+}
+
+.brand:hover {
+  color: #fff;
+}
+
+.brand img {
+  width: 44px;
+  height: 44px;
+  margin-right: 10px;
+}
+
+.desktop-nav a {
+  color: #d8e3e7;
+  margin-left: 24px;
+  font-size: 15px;
+}
+
+.desktop-nav a:hover {
+  color: #e7a61a;
+}
+
+.call-link {
+  background: #e7a61a;
+  color: #142a34;
+  padding: 10px 16px;
+  border-radius: 2px;
+  font-weight: bold;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(8, 25, 33, .62), rgba(8, 25, 33, .74)), url("../img/hero-real-estate.jpg") center/cover;
+  color: #fff;
+}
+
+.project-badge,
+.section-label {
+  display: inline-block;
+  color: #e7a61a;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.hero-section h1 {
+  font-size: 56px;
+  line-height: 1.08;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 18px;
+  max-width: 650px;
+  color: #e9eef0;
+  margin-bottom: 28px;
+}
+
+.btn-main,
+.btn-outline-light {
+  display: inline-block;
+  padding: 13px 22px;
+  margin-right: 12px;
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.btn-main {
+  background: #e7a61a;
+  color: #142a34;
+}
+
+.btn-outline-light {
+  border: 1px solid rgba(255,255,255,.65);
+  color: #fff;
+}
+
+.lead-card {
+  background: #fff;
+  color: #1f2933;
+  padding: 30px;
+  border-radius: 3px;
+  box-shadow: 0 22px 55px rgba(0,0,0,.28);
+}
+
+.lead-card h3 {
+  font-weight: 800;
+  color: #142a34;
+  margin-bottom: 8px;
+}
+
+.lead-card input,
+.lead-card select,
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #d7d2c8;
+  padding: 13px;
+  margin-bottom: 13px;
+  background: #fbfaf7;
+}
+
+.lead-card button,
+.contact-form button {
+  width: 100%;
+  background: #142a34;
+  color: #fff;
+  border: 0;
+  padding: 13px 18px;
+  font-weight: 700;
+}
+
+.section {
+  padding: 82px 0;
+}
+
+.agency-section,
+.services-section {
+  background: #fff;
+}
+
+.section-title {
+  max-width: 720px;
+  margin-bottom: 34px;
+}
+
+.section-title h2,
+.agency-section h2,
+.contact-section h2 {
+  color: #142a34;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.experience-box {
+  background: #142a34;
+  color: #fff;
+  padding: 45px;
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 8px solid #e7a61a;
+}
+
+.experience-box strong {
+  font-size: 76px;
+  line-height: 1;
+  color: #e7a61a;
+}
+
+.experience-box span {
+  font-size: 19px;
+  margin-top: 12px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 28px;
+}
+
+.stats-row div {
+  border-left: 3px solid #e7a61a;
+  padding-left: 14px;
+}
+
+.stats-row b {
+  display: block;
+  color: #142a34;
+  font-size: 30px;
+}
+
+.stats-row span {
+  color: #66727a;
+  font-size: 14px;
+}
+
+.property-card {
+  background: #fff;
+  border: 1px solid #e2ddd2;
+  height: 100%;
+  transition: .25s;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(40, 34, 24, .12);
+}
+
+.property-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.property-content {
+  padding: 22px;
+}
+
+.type {
+  display: inline-block;
+  background: #f1e2bd;
+  color: #7a5310;
+  padding: 5px 9px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.property-content h3 {
+  color: #142a34;
+  font-weight: 800;
+  font-size: 21px;
+}
+
+.property-content strong {
+  display: block;
+  margin-top: 12px;
+  color: #1d654f;
+  font-size: 19px;
+}
+
+.service-box {
+  background: #f7f3ec;
+  padding: 32px;
+  height: 100%;
+  border-bottom: 4px solid #142a34;
+}
+
+.service-box i {
+  color: #e7a61a;
+  font-size: 38px;
+}
+
+.service-box h3 {
+  margin-top: 18px;
+  color: #142a34;
+  font-weight: 800;
+}
+
+.testimonial-section {
+  background: #142a34;
+}
+
+.quote-box {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  color: #fff;
+}
+
+.quote-box p {
+  font-size: 27px;
+  line-height: 1.5;
+}
+
+.quote-box span {
+  color: #e7a61a;
+}
+
+.contact-section {
+  background: #f7f3ec;
+}
+
+.contact-section i {
+  color: #e7a61a;
+  margin-right: 8px;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 28px;
+  border: 1px solid #e2ddd2;
+}
+
+.contact-form textarea {
+  height: 140px;
+}
+
+footer {
+  background: #0d1d24;
+  color: #cbd5da;
+  padding: 22px 0;
+  font-size: 14px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 95px;
+  }
+
+  .hero-section h1 {
+    font-size: 40px;
+  }
+
+  .lead-card {
+    margin-top: 30px;
+  }
+
+  .stats-row {
+    display: block;
+  }
+
+  .stats-row div {
+    margin-bottom: 18px;
+  }
+}
